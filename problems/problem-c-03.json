@@ -1,0 +1,52 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Jordan",
+            "object": "Linda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Linda",
+            "object": "Kim"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Ira",
+            "object": "Linda"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Ayansh"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Jordan",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Linda",
+            "result": "O"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Ayansh"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Kim"
+        }
+    ]
+}

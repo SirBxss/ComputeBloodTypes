@@ -1,0 +1,61 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Ayansh",
+            "object": "Agnieszka"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Agnieszka",
+            "object": "Omar"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ayansh",
+            "object": "Ira"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Youssef"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Omar",
+            "object": "Maria"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Omar",
+            "object": "Linda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Omar",
+            "object": "Yufei"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Yufei",
+            "result": "AB"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Omar",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Ira"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Maria"
+        }
+    ]
+}

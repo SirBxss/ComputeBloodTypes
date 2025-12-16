@@ -1,0 +1,47 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Jordan",
+            "object": "Noel"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Jordan",
+            "object": "Prisha"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Jordan",
+            "object": "Noel"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Jordan",
+            "object": "Leslie"
+        }
+    ],
+    "country": "South Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Jordan",
+            "result": "AB"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Leslie",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Prisha"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Noel"
+        }
+    ]
+}

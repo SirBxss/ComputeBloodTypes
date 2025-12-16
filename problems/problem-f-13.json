@@ -1,0 +1,75 @@
+{
+    "family-tree": [
+        {
+            "relation": "mother-of",
+            "subject": "Yufei",
+            "object": "Linda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Rory",
+            "object": "Zeinab"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Linda",
+            "object": "Sasha"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Linda",
+            "object": "Lyn"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Rory",
+            "object": "Linda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Sasha",
+            "object": "Prisha"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Lyn",
+            "object": "Omar"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Lyn",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Omar",
+            "result": "B"
+        },
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Yufei",
+            "result": "B"
+        },
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Prisha",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Lyn"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Prisha"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Rory"
+        }
+    ]
+}

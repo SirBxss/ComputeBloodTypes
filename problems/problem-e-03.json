@@ -1,0 +1,79 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Dana",
+            "object": "Sam"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Dana",
+            "object": "Ava"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Dana",
+            "object": "Lyn"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Dana",
+            "object": "Noel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Sam",
+            "object": "Leslie"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Daniel"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Muhammed"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Ava",
+            "result": "O"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Daniel",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Noel",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Lyn",
+            "result": "A"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Muhammed"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Leslie"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Sam"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Dana"
+        }
+    ]
+}

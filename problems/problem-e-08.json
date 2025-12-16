@@ -1,0 +1,56 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Leslie",
+            "object": "Sasha"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Leslie",
+            "object": "Noel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Leslie",
+            "object": "Mehmet"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Leslie",
+            "object": "Omar"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Omar",
+            "object": "Calvin"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Leslie",
+            "object": "Lindsay"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Calvin",
+            "result": "AB"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Omar",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Sasha"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Lindsay"
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Muhammed",
+            "object": "Zeinab"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Muhammed",
+            "object": "Ira"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Muhammed",
+            "object": "Lindsay"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Lindsay",
+            "object": "Dana"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Muhammed",
+            "object": "Yufei"
+        }
+    ],
+    "country": "South Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Yufei",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Dana",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Ira",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Zeinab"
+        }
+    ]
+}

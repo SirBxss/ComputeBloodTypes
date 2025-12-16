@@ -1,0 +1,80 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Ira",
+            "object": "Sam"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Sam",
+            "object": "Lindsay"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Sam",
+            "object": "Zeinab"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Sam",
+            "object": "Zeinab"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Zeinab",
+            "object": "Kim"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Kim",
+            "object": "Daniel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Daniel",
+            "object": "Agnieszka"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Sam",
+            "object": "Ava"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Daniel",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Sam",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Agnieszka",
+            "result": "O"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Ira",
+            "result": "O"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Ava"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Zeinab"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Kim"
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "family-tree": [
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Muhammed"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Daniel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Ava",
+            "object": "Muhammed"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Dana"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Ava",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Muhammed",
+            "result": "A"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Dana"
+        }
+    ]
+}

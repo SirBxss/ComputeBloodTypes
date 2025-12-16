@@ -1,0 +1,42 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Daniel",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Daniel",
+            "object": "Kim"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Ahmed",
+            "object": "Youssef"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Daniel",
+            "object": "Mehmet"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Youssef",
+            "object": "Muhammed"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Muhammed",
+            "result": "A"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Kim"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Omar",
+            "object": "Amanda"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Omar",
+            "object": "Samantha"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Omar",
+            "object": "Nora"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Samantha",
+            "object": "Agnieszka"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Amanda",
+            "object": "Lindsay"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Nora",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Omar",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Lindsay"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Daniel"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Amanda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Youssef"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Youssef",
+            "result": "A"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Amanda",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Ahmed"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Daniel"
+        }
+    ]
+}

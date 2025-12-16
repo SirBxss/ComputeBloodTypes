@@ -1,0 +1,52 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Dana",
+            "object": "Leslie"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Leslie",
+            "object": "Lindsay"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Dana",
+            "object": "Leslie"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Lindsay",
+            "object": "Maria"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Leslie",
+            "object": "Nora"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Maria",
+            "result": "O"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Leslie",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Lindsay"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Nora"
+        }
+    ]
+}

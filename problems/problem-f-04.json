@@ -1,0 +1,61 @@
+{
+    "family-tree": [
+        {
+            "relation": "mother-of",
+            "subject": "Lindsay",
+            "object": "Nora"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Lindsay",
+            "object": "Ava"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Nora",
+            "object": "Sasha"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Lindsay",
+            "object": "Linda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Lindsay",
+            "object": "Ira"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Lindsay",
+            "object": "Ira"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Nora",
+            "object": "Prisha"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Sasha",
+            "result": "AB"
+        },
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Nora",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Prisha"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Linda"
+        }
+    ]
+}

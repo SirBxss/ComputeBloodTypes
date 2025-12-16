@@ -1,0 +1,47 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Ayansh",
+            "object": "Youssef"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ayansh",
+            "object": "Rory"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Rory",
+            "object": "Noel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Youssef",
+            "object": "Muhammed"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ayansh",
+            "object": "Rory"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Rory",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Muhammed",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Youssef"
+        }
+    ]
+}

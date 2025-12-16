@@ -1,0 +1,43 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Ahmed",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ahmed",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ahmed",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ahmed",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Ahmed",
+            "object": "Ayansh"
+        }
+    ],
+    "country": "South Wumponia",
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Ayansh",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Ahmed"
+        }
+    ]
+}

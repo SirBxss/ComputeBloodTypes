@@ -1,0 +1,38 @@
+{
+    "family-tree": [
+        {
+            "relation": "mother-of",
+            "subject": "Lindsay",
+            "object": "Amanda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Lindsay",
+            "object": "Amanda"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Amanda",
+            "object": "Rory"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Lindsay",
+            "object": "Amanda"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Rory",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Amanda"
+        }
+    ]
+}

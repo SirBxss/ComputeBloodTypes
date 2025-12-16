@@ -1,0 +1,43 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Youssef",
+            "object": "Amanda"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Youssef",
+            "object": "Muhammed"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Youssef",
+            "object": "Maria"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Youssef",
+            "object": "Sam"
+        }
+    ],
+    "country": "South Wumponia",
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Youssef",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Maria",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Muhammed"
+        }
+    ]
+}

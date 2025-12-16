@@ -1,0 +1,57 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Jordan"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Rory"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Rory"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Rory",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Jordan",
+            "object": "Lyn"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ayansh",
+            "object": "Leslie"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Ahmed"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Rory",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Lyn"
+        }
+    ]
+}

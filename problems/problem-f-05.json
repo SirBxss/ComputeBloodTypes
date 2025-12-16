@@ -1,0 +1,71 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Agnieszka"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Noel",
+            "object": "Agnieszka"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Noel",
+            "object": "Muhammed"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Agnieszka",
+            "object": "Sasha"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Sasha",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Sasha",
+            "object": "Ahmed"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Muhammed",
+            "object": "Daniel"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Agnieszka",
+            "object": "Zeinab"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Sasha",
+            "result": "AB"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Zeinab",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Noel",
+            "result": "AB"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Sasha"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Ahmed"
+        }
+    ]
+}

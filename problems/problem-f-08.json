@@ -1,0 +1,41 @@
+{
+    "family-tree": [
+        {
+            "relation": "father-of",
+            "subject": "Youssef",
+            "object": "Amanda"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Youssef",
+            "object": "Sasha"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Youssef",
+            "object": "Sasha"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Amanda",
+            "object": "Dana"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Sasha",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Dana"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Sasha"
+        }
+    ]
+}

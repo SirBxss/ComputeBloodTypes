@@ -1,0 +1,38 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Leslie",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Ayansh"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Leslie",
+            "object": "Amanda"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Ayansh",
+            "object": "Prisha"
+        }
+    ],
+    "country": "North Wumponia",
+    "test-results": [
+        {
+            "type": "cheap-bloodtype-test",
+            "person": "Ira",
+            "result": "O"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Prisha"
+        }
+    ]
+}

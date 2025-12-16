@@ -1,0 +1,41 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Ahmed",
+            "object": "Kim"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Kim",
+            "object": "Omar"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Kim",
+            "object": "Ira"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Ira",
+            "object": "Jordan"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Ira",
+            "result": "A"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Jordan"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Omar"
+        }
+    ]
+}

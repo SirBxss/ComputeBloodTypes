@@ -1,0 +1,70 @@
+{
+    "family-tree": [
+        {
+            "relation": "parent-of",
+            "subject": "Ira",
+            "object": "Daniel"
+        },
+        {
+            "relation": "father-of",
+            "subject": "Daniel",
+            "object": "Yufei"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Maria"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Maria",
+            "object": "Sam"
+        },
+        {
+            "relation": "parent-of",
+            "subject": "Sam",
+            "object": "Omar"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ira",
+            "object": "Daniel"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Yufei",
+            "object": "Ava"
+        },
+        {
+            "relation": "mother-of",
+            "subject": "Ava",
+            "object": "Leslie"
+        }
+    ],
+    "test-results": [
+        {
+            "type": "bloodtype-test",
+            "person": "Ava",
+            "result": "B"
+        },
+        {
+            "type": "bloodtype-test",
+            "person": "Leslie",
+            "result": "B"
+        }
+    ],
+    "queries": [
+        {
+            "type": "bloodtype",
+            "person": "Yufei"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Maria"
+        },
+        {
+            "type": "bloodtype",
+            "person": "Sam"
+        }
+    ]
+}
